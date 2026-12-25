@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.6.0](https://github.com/jwt/ruby-jwt/compare/v3.5.0...v3.6.0) (2026-12-25)
+
+
+### Features
+
+* Add rsa_min_key_bits configuration for the minimum RSA key length ([#857](https://github.com/jwt/ruby-jwt/issues/857)) ([@anakinj](https://github.com/anakinj)) ([9f87ab2](https://github.com/jwt/ruby-jwt/commit/9f87ab20416e489f89f362e27933cebdcd46664a))
+
+
+### Fixes and enhancements
+
+* Export compressed EC keys with uncompressed JWK coordinates ([#862](https://github.com/jwt/ruby-jwt/issues/862)) ([@estevecastells](https://github.com/estevecastells)) ([340f1f5](https://github.com/jwt/ruby-jwt/commit/340f1f5e05225fcf487b30883bc6f28c095d139b))
+* Raise JWT::JWKError for a non-string EC or oct JWK key parameter ([#854](https://github.com/jwt/ruby-jwt/issues/854)) ([@zpoken-dev](https://github.com/zpoken-dev)) ([3b90423](https://github.com/jwt/ruby-jwt/commit/3b9042330f2e6d8b21b3e92a3155c23d0f2d9eb0))
+
 ## [3.5.0](https://github.com/jwt/ruby-jwt/compare/v3.4.0...v3.5.0) (2026-12-19)
 
 
